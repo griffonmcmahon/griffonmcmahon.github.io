@@ -9,7 +9,7 @@ category: Research
 
 This is a project I completed while in <a href="https://kodlab.seas.upenn.edu/">Kod*lab</a> at UPenn, where we managed to stabilize movement for a tailed biped named <b>Jerboa</b> in the sagittal plane by using hip actuators to energize the system while using the tail to keep it steady. 
 
-Unfortunately, the work remains unpublished due to scope creep, but I am quite proud of my work in tuning the controllers with the goal of increasing stability and growing the basin of attraction. At the very least, you can see it working in the video below:
+I am quite proud of my work in tuning the controllers with the goal of increasing stability and growing the basin of attraction. We weren't able to find a good journal to publish it with due to it becoming a behemoth of a proof-based paper over time, but it is [available to read here](https://arxiv.org/abs/2608.10387). You can see it working in the video below:
 
 <p align="center"><iframe width="728" height="410" src="https://www.youtube.com/embed/cNPpklhQrhM?si=r5RpU6puVKvkspUV" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
 <div class="caption">
